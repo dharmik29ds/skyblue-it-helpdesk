@@ -1,0 +1,22 @@
+{
+  "name": "SKY BLUE IT Helpdesk",
+  "short_name": "SKY BLUE",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0866e9",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/joshidharmik221-eng/skyblue-it-helpdesk/main/public/skyblue-logo.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/joshidharmik221-eng/skyblue-it-helpdesk/main/public/skyblue-logo.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
